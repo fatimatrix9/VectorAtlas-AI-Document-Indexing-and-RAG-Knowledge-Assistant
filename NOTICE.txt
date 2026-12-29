@@ -1,0 +1,6 @@
+Source repository referenced in the supplied README:
+https://github.com/coder-msk/Qdrant-Vector-Store-Knowledge-Base
+
+This package reorganizes the supplied workflow and documentation. The source
+reference is preserved for traceability. No specific reuse terms were stated
+in the supplied archive; confirm permission before public distribution.
